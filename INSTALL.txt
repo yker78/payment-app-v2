@@ -1,0 +1,11 @@
+PAYMENT APP V2 - NEW LOGO
+
+This is a separate fresh package. It does not modify your existing payment-app-560 repository.
+
+1. Create a NEW GitHub repository (for example: payment-app-v2).
+2. Upload ALL files and the icons folder while keeping the folder structure.
+3. In Settings > Pages, choose Deploy from a branch, branch main, folder /(root), then Save.
+4. Wait for GitHub Pages to publish, then open the new HTTPS site in Chrome.
+5. Install the new app. If the old Payment app is already installed, keep it until you confirm the new one works.
+
+The app screen is based on the approved Payment V3.0 layout. This is a front-end screen, not a payment gateway.
