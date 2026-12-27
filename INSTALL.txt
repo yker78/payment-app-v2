@@ -1,11 +1,10 @@
-PAYMENT APP V2 - NEW LOGO
+PAYMENT APP - LOGO UPDATE V2
 
-This is a separate fresh package. It does not modify your existing payment-app-560 repository.
+Upload/replace these files at the ROOT of your existing GitHub repository (same level as index.html):
+- index.html
+- manifest.webmanifest
+- sw.js
+- icons/payment-icon-192.png
+- icons/payment-icon-512.png
 
-1. Create a NEW GitHub repository (for example: payment-app-v2).
-2. Upload ALL files and the icons folder while keeping the folder structure.
-3. In Settings > Pages, choose Deploy from a branch, branch main, folder /(root), then Save.
-4. Wait for GitHub Pages to publish, then open the new HTTPS site in Chrome.
-5. Install the new app. If the old Payment app is already installed, keep it until you confirm the new one works.
-
-The app screen is based on the approved Payment V3.0 layout. This is a front-end screen, not a payment gateway.
+Keep the icons folder name exactly as shown. Commit the changes. Then open the GitHub Pages URL and refresh. If the old launcher icon remains, uninstall the old home-screen app and install it again from Chrome after the site updates.
